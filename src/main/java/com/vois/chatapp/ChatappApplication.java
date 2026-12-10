@@ -1,5 +1,4 @@
 package com.vois.chatapp;
-
 import com.sun.tools.javac.resources.compiler;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
