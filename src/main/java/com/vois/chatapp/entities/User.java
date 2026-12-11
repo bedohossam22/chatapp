@@ -11,11 +11,11 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @NotBlank(message = "Username is required")
+    @NotBlank(message = "Username is a must")
     @Column(unique = true)
     private String username;
 
-    @NotBlank(message = "Password is required")
+    @NotBlank(message = "Password is  a must")
     private String password;
 
     private String role; // "ROLE_CUSTOMER", "ROLE_AGENT", or "ROLE_ADMIN"
